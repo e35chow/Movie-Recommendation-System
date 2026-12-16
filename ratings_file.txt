@@ -1,0 +1,7 @@
+3026	Hello, Dolly! (1969)	Comedy|Musical|Romance	5.0
+20982	Kenobi: A Star Wars Story (2019)	Adventure|Fantasy|Sci-Fi	4.9
+20982	Kenobi: A Star Wars Story (2019)	Adventure|Fantasy|Sci-Fi	3.2
+7163	Hello I Must Be Going (2012)	Comedy|Drama|Romance	3.12
+75	Star Maker, The (Uomo delle stelle, L') (1995)	Drama	3.2
+151	Star Wars: Episode IV - A New Hope (1977)	Action|Adventure|Sci-Fi	0.3
+192	Star Trek: Generations (1994)	Adventure|Drama|Sci-Fi	3.0
